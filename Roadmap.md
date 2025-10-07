@@ -7,10 +7,14 @@
 
 A proposta é alinhar os processos atuais de compras da GL Events a esses três pilares, buscando soluções estruturadas, sustentáveis e aderentes às melhores práticas globais.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Alinhamento com diretrizes de governança global  
 - Reforço da credibilidade do departamento de Compras perante auditorias e matriz  
 - Criação de um modelo único, escalável e comparável entre unidades  
+
+</details>
 
 ---
 
@@ -22,11 +26,15 @@ Assim, ele acaba transferindo uma responsabilidade orçamentária que deveria pe
 
 A responsabilidade de Compras, por sua vez, deve ser buscar competitividade de mercado e redução de custos, com base em processos formais de concorrência e análise técnica/comercial.  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Redefinição de responsabilidades e fortalecimento da governança  
 - Maior previsibilidade orçamentária e controle das verbas por área  
 - Otimização do tempo de Compras, priorizando negociações estratégicas  
 - Redução de retrabalho e ganho de poder de barganha junto ao mercado  
+
+</details>
 
 ---
 
@@ -41,11 +49,15 @@ Quando a solicitação chega ao departamento de Compras, é fundamental aplicar 
 - Classificar o nível de urgência: Baixa, Média, Alta e Desvio de Processo  
 - Criar o conceito de Desvio de Processo, aplicável em situações emergenciais sem concorrência formal  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Melhoria na qualidade das solicitações e definição técnica das demandas  
 - Redução de urgências e improvisos operacionais  
 - Maior transparência e previsibilidade nas decisões de compra  
 - Base estruturada para geração de indicadores e acompanhamento de performance  
+
+</details>
 
 ---
 
@@ -57,10 +69,14 @@ Com a qualificação estruturada da demanda, será possível:
 - Medir o cumprimento do SLA de Compras  
 - Monitorar níveis de concorrência, lead time e savings  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Criação de métricas auditáveis e indicadores de performance  
 - Maior previsibilidade e controle sobre entregas  
 - Identificação de gargalos e oportunidades de economia real  
+
+</details>
 
 ---
 
@@ -70,11 +86,15 @@ Hoje, o solicitante atua também como aprovador final, o que compromete a imparc
 A nova proposta prevê que a aprovação ocorra no momento da requisição, com a obrigatoriedade de um orçamento prévio trazido pelo solicitante.  
 Após a RC aprovada, a área de Compras assume o processo, realizando a qualificação comercial e definindo se se trata de uma compra de prateleira ou um desenvolvimento.  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Segregação de funções e fortalecimento da integridade do processo  
 - Eliminação de aprovações cruzadas e conflitos de interesse  
 - Maior agilidade e clareza nas etapas do fluxo de compras  
 - Padronização do workflow em conformidade com auditorias  
+
+</details>
 
 ---
 
@@ -85,11 +105,15 @@ Após a RC aprovada, a área de Compras assume o processo, realizando a qualific
 - Inserir campos obrigatórios: início, término, SLA, spend e descrição detalhada  
 - Futuramente, bloquear POs para fornecedores sem contrato vigente  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Redução de riscos contratuais e maior controle sobre vigências e escopos  
 - Melhoria na rastreabilidade jurídica e operacional  
 - Prevenção de contratações sem cobertura contratual  
 - Visão consolidada de compromissos e prazos por BU  
+
+</details>
 
 ---
 
@@ -106,11 +130,15 @@ Devem ser adotados critérios mínimos:
 ### Scorecard de Fornecedores
 Criação de um Scorecard de Desempenho, avaliando qualidade, prazo, conformidade e sustentabilidade.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Base de fornecedores mais qualificada e confiável  
 - Redução de riscos fiscais, jurídicos e reputacionais  
 - Melhoria contínua via avaliação de desempenho (scorecard)  
 - Aderência a critérios ESG e políticas globais de compliance  
+
+</details>
 
 ---
 
@@ -119,11 +147,15 @@ Criação de um Scorecard de Desempenho, avaliando qualidade, prazo, conformidad
 A aplicação de catálogos transforma o contrato em um instrumento estratégico de custo e qualidade.  
 Isso garante concorrência contínua, redução de lead time e padronização de insumos.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Consolidação de políticas de preço e fornecimento  
 - Redução de lead time e aumento de previsibilidade  
 - Facilitação das cotações e aprovações  
 - Controle de qualidade e padronização de insumos e serviços  
+
+</details>
 
 ---
 
@@ -132,10 +164,14 @@ Isso garante concorrência contínua, redução de lead time e padronização de
 O objetivo não é restringir, mas regulamentar.  
 Aplicar travas sistêmicas no SAP: se um usuário não comprador realizar mais de três compras de R$ 5 mil com o mesmo fornecedor no mês, ou compras repetidas, o sistema deve bloquear a transação.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Prevenção de fracionamento de compras e riscos de bypass  
 - Maior controle e integridade das pequenas despesas  
 - Automação de regras e redução de intervenção manual  
+
+</details>
 
 ---
 
@@ -146,10 +182,14 @@ O saving deve ser mensurado:
 - Pela redução obtida frente ao menor preço anterior  
 - Pelo ganho de gestão de estoque e eventuais rebates  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Mensuração real dos ganhos obtidos em cada negociação  
 - Criação de métricas de economia sustentada  
 - Reforço da cultura de eficiência e gestão de valor  
+
+</details>
 
 ---
 
@@ -157,10 +197,14 @@ O saving deve ser mensurado:
 
 Aplicar o conceito à realidade dos Venues, avaliando oportunidades de internalização de serviços hoje terceirizados, com estudo de viabilidade junto ao RH e demais áreas.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Redução de custos fixos de terceiros no médio prazo  
 - Melhor aproveitamento de recursos e produtividade interna  
 - Decisões baseadas em análise técnica e econômica  
+
+</details>
 
 ---
 
@@ -168,10 +212,14 @@ Aplicar o conceito à realidade dos Venues, avaliando oportunidades de internali
 
 A proposta visa estruturar o processo de Compras para gerar indicadores confiáveis, possibilitando monitoramento contínuo da performance e integração com o Supply Chain.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Integração entre planejamento, compras e operações  
 - Visão de ponta a ponta da cadeia de suprimentos  
 - Dados confiáveis para decisões estratégicas  
+
+</details>
 
 ---
 
@@ -179,10 +227,14 @@ A proposta visa estruturar o processo de Compras para gerar indicadores confiáv
 
 A implantação do catálogo contribui diretamente para reduzir informalidades e fortalecer o controle dos processos de compras.
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Mitigação de desvios e informalidade processual  
 - Aumento da eficiência e rastreabilidade das solicitações  
 - Padronização operacional e melhoria contínua  
+
+</details>
 
 ---
 
@@ -193,10 +245,14 @@ A implantação do catálogo contribui diretamente para reduzir informalidades e
 - Avaliação de risco socioambiental dos fornecedores  
 - Aderência ao código de conduta e políticas de compliance global  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Aderência às políticas globais de sustentabilidade e ética  
 - Reforço da imagem institucional e reputacional da GL  
 - Maior controle sobre riscos sociais, ambientais e legais  
+
+</details>
 
 ---
 
@@ -206,7 +262,11 @@ A implantação do catálogo contribui diretamente para reduzir informalidades e
 - Concorrência: deve ser aplicada a partir da RC aprovada, não na etapa anterior  
 - Escopo e Sistemas de Compras: necessidade de padronização e integração sistêmica  
 
-### Benefícios
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
 - Adoção gradual e planejada das melhorias  
 - Integração sistêmica e redução de falhas operacionais  
 - Base sólida para auditorias e certificações futuras  
+
+</details>
